@@ -10,7 +10,7 @@ After about 20 years serving in cross-cultural ministry and Bible Translation mi
 
 As I came across indigitous in 2016, I see they are doing something similar with better resources of localization. I created a project of GOSP4EL
 
-3. GOSP4EL(Hong Kong events)
+3.  GOSP4EL(Hong Kong events)
 
 a. the meeting of sharing vision of GOSP4EL November 8, 2015
 
