@@ -2,7 +2,7 @@ Welcome to the GOSP4EL-HK meeting- wiki!
 
 #GOSP4EL(Hong Kong events) -- We started with the [the vision sharing meeting of GOSP4EL](https://www.facebook.com/events/422999574575703/) on November 8, 2015
 
-b. a series of GOSP4EL(HK) meeting
+Then, we had a series of GOSP4EL(HK) meeting
 
 1. July 17, 2016
 
