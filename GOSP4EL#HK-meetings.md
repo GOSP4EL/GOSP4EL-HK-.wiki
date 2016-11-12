@@ -10,6 +10,11 @@ Then, we had a series of GOSP4EL(HK) meeting
 
 3. Oct 9, 2016
 
+Then next one: 
+
+4. Feb 18, 2017:
+
+https://www.facebook.com/events/222173331529581/
 
 I hope that we can put our discussion and collaboration for action and impact for God's glory.
 
