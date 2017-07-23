@@ -12,7 +12,11 @@ Then, we had a series of GOSP4EL(HK) meeting
 
 4. Feb 18, 2017 https://www.facebook.com/events/222173331529581/
 
-5. Next one, one Saturday afternoon, June to July, 2017
+5. July 8, 2017,Gosp4el-Hk#5聖經翻譯2017  https://goo.gl/HRPjnF
+
+6. July 22,2017,gosp4el_hk#6基督徒的使命實踐与資源共享,  https://goo.gl/epTg3Q
+
+7. October 20-22, 2017 Hackathon?? Looking for venue
 
 I hope that we can put our discussion and collaboration for action and impact for God's glory.
 
