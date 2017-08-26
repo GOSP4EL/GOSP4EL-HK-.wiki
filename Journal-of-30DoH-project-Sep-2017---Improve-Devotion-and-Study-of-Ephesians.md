@@ -25,11 +25,12 @@ Start learning charting with BibleArc.
 3. Make sure it’s your goal and not someone else’s goal.  
 OK. I'll make a personal commitment and plan to audit the course.
 
-
-㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿㼿
-personal desires and values.”
 4. Write it down on a note card and post it somewhere you will see it. 
+Done.
+
 5. Share it in the Facebook group.
+I will do this after, I save this page.
+
 
 
 
