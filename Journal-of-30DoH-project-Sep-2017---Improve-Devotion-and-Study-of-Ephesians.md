@@ -31,7 +31,7 @@ Done.
 5. Share it in the Facebook group.
 I will do this after, I save this page.
 
-##Day 2, Aug 29, 2017
+## Day 2, Aug 29, 2017
 
 I came across the difficulty as my computer need to be fixed and I got the computer back and return home very late last night. I also found it is a bit ambiguous about what does it mean study God's word in depth. What good if I understand in depth without obeying it. Maybe I can share with other, at least other can obey God's instruction after the exposition. Why can't Christians apply God's instruction in our daily life? I think that is an important question.
 
