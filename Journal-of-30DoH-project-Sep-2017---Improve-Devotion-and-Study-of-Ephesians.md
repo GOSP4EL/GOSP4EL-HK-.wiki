@@ -82,7 +82,39 @@ I think I have spend 30 minutes for today's assignment.
 
 5. I believe this can strength my spiritual vitality and develop a hobby of study God's word in depth.
 
+## Day 3, Aug 30, 2017 Learning about the tools and vocab
+
+I spend some time, more than 30 minutes, to figure out what kind of tools for Greek text studies and a bit of reading and vocab drill for Ephesians. I have been using:
+1. Paratext 7, for scriptural translation project with a lot of resources and source language text and lexicons. Discourse may need to handle with other tools like FLEX or BART(Biblical Analysis and Research Tools), which I didn't install in my new computer yet. While Paratext 7 and BART is only for Bible Translation practitioners. Paratext 8 was issued this year with basic tier for general public.
+
+2. Logos 7, with TW edition. I am still exploring this.
+3. Bibleworks, it came with some rather complicated charting/diagram of Greek N.T. studies by a Prof. from Bob Jones University. However, I found the flash card with filter very helpful.
+
+I spend some time to go through a couple hundred vocabs today. Those are highly frequent used terms. I may try to tackle another 50 tomorrow, then 30 each day in the next week.
+
+I also found out even though Biblearc doesn't allow me to save the work, but it allow me to print or download the indented Greek text along with the English text to PDF. Thank you, Biblearc, I didn't pay them anything. They also allow free subscription for people from the third world country. May the Lord bless your team. I have send an email about parallel text with Chinese version and Chinese interface. Please left this up in your prayer. 
+
+As I browse through the Greek vocab of Ephesian, I found there are a number of synonymous in the Greek text. I fear that it is very difficult to know the subtle difference of these Greek words, which were not used frequently in the text.
+My questions:
+
+1. If the text have a lot of unique words in certain kind of book, what does it tell me about the author? 
+In Eph 500 vocabs for 130 verses, with 29 unique words in N.T. It would be interest to do this kind of research with computer and statistic tools. What is the implication of this to my work with TBTA, machine translation for Bible translation?
+
+2. Many of these unique words are long enough to break down into different morpheme. Thus, breaking them down into parts can be a good strategy to learn and guess their meaning. Usually they are content words, i.e. verb, noun, adjective.
+
+3. How do I know the significance of these unique words or less frequently appear words? 
 
 
+Today's question of 30 days Hastle is about "How".
+
+How can I achieve the goals: study Ephesian in depth.
+
+1. I chart the text with Biblearc and print it out. I also ask them to see whether they can do me a favor and let me to subscribe it free. Then, I can do a better job of adding notes, etc.
+
+2. I spend 30 minutes= for the studying, either in the morning after my bible reading or after dinner. I realized that I may missed a few days. I will make it up, during the weekends.
+
+3. I write this wiki. And hopefully this is not just an exercise. I hope I can develop a habit spending more time in the Bible study. At the same time, I would like to share what I learned with others feedback and comment. Usually what I posted in the github, blog or facebook is not that popular. At least it will stay there for awhile and and people can have a look.
+
+4. I am thinking to provide translation consultation for Ephesians. This can motivate my study and also killing 2 birds with one stone.
 
 
