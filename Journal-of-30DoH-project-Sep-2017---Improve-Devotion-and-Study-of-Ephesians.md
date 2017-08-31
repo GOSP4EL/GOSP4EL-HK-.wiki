@@ -128,3 +128,6 @@ Today I also learned that BART can allow different marking of different tense, e
 2. How are the Biblical author using the length of sentences and relative clauses? 
 
 I think Paul and other epistle writer seems using many of the long sentences and relative clauses, comparing with narrative in gospel. I think translators need to pay attention between different genre.
+
+One fun things to do is try to beautify this wiki with picture like BART. :)
+
