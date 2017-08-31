@@ -131,3 +131,5 @@ I think Paul and other epistle writer seems using many of the long sentences and
 
 One fun things to do is try to beautify this wiki with picture like BART. :)
 
+Count down Eph vocab about 38/500+. 208 more to go.
+
