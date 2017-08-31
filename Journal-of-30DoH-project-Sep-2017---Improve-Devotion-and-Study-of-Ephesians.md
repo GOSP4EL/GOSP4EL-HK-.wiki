@@ -125,7 +125,12 @@ Today I also learned that BART can allow different marking of different tense, e
 
 1. How reliable is the comma and other punctuation along with the verse number in different versions? 
 
-2. How are the Biblical author using the length of sentences and relative clauses? 
+2. How are the Biblical author using different length of sentences and relative clauses? 
+
+3. There are different tenses scattering in the passage? Primarily aorist tense? The emphasis of the time and continuity of Greek can be quite different from other languages. What do we need to pay attention to this and in different genre and discourse.
+
+
+
 
 I think Paul and other epistle writer seems using many of the long sentences and relative clauses, comparing with narrative in gospel. I think translators need to pay attention between different genre.
 
