@@ -117,4 +117,14 @@ How can I achieve the goals: study Ephesian in depth.
 
 4. I am thinking to provide translation consultation for Ephesians. This can motivate my study and also killing 2 birds with one stone.
 
+## Day 4, Aug 31, 2017 Add an element of fun
 
+I just found that I can use BART quite well to chart the passage of different versions in Biblical languages and a number of version of different languages, but not Chinese yet. I am thinking one of the fun thing that I can do is to work on memorise.com and may be even to start a project of Learning Ephesian with memorize. Memorize.com using kind of gamification to motivate people. However, 
+
+Today I also learned that BART can allow different marking of different tense, e.g. aorist, perfect, present, infinitive ... etc. I have the following questions about the Grk text:
+
+1. How reliable is the comma and other punctuation along with the verse number in different versions? 
+
+2. How are the Biblical author using the length of sentences and relative clauses? 
+
+I think Paul and other epistle writer seems using many of the long sentences and relative clauses, comparing with narrative in gospel. I think translators need to pay attention between different genre.
