@@ -139,3 +139,25 @@ One fun things to do is try to beautify this wiki with picture like BART. :)
 Count down Eph vocab about 38/500+. 208 more to go.
 
 ![Something Wrong!](https://github.com/GOSP4EL/GOSP4EL-HK-/blob/master/bartChart.GIF)
+
+# Day 5, Sep 1st, 2017
+
+Keep charting for Ephesian 1.
+As 30Doh suggested me adding a fun element. I started working on Koine Greek vocab of Memrise.com. You can also join me. 
+
+https://www.memrise.com/courses/english/?q=koine+greek
+
+I got 5 millions points already.
+My goal in next 30 days is to reach 600 vocabs. Now is sth like 78.
+I will also review BibleWorks Eph. vocab.
+
+Observation:
+
+1. While participle appear in the beginning of the sentence, but it seem to me that it is more adverbial and not as significant as finite verb. I think this can be a good hint for charting in general.
+cf. http://ntgreek.org/pdf/adverbial_participles.pdf
+
+2. What are the frequency of using participle, compare  with finite verb? What are the tense distribution of the finite verb?
+
+30DoH questions: Micro and Macro
+
+I don't really know why the author using the terms macro and micro. However I got his point about some days finishing the goals can be more difficult than the other days. In my case, most of my time, traveling time make me difficult to follow my routine. I am glad that I am not going to travel this month. This tip can be helpful, when I set my goal and notice that my routine can't be followed because of traveling or other foreseeable reason/obstacle. Actually last couple days I will travel. I think I'll try to make good use of the time in the airport or on the plane/bus to meditate Ephesians and think about the application. So far I think I am doing pretty well and spend more than 30 minutes per day for studying Ephesians and making notes like this.
