@@ -138,3 +138,4 @@ One fun things to do is try to beautify this wiki with picture like BART. :)
 
 Count down Eph vocab about 38/500+. 208 more to go.
 
+![Something Wrong!](https://github.com/GOSP4EL/GOSP4EL-HK-/blob/master/bartChart.GIF)
