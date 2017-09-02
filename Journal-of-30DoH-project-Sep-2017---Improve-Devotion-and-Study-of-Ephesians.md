@@ -140,7 +140,7 @@ Count down Eph vocab about 38/500+. 208 more to go.
 
 ![Something Wrong!](https://github.com/GOSP4EL/GOSP4EL-HK-/blob/master/bartChart.GIF)
 
-# Day 5, Sep 1st, 2017
+## Day 5, Sep 1st, 2017
 
 Keep charting for Ephesian 1.
 As 30Doh suggested me adding a fun element. I started working on Koine Greek vocab of Memrise.com. You can also join me. 
@@ -161,3 +161,12 @@ cf. http://ntgreek.org/pdf/adverbial_participles.pdf
 30DoH questions: Micro and Macro
 
 I don't really know why the author using the terms macro and micro. However I got his point about some days finishing the goals can be more difficult than the other days. In my case, most of my time, traveling time make me difficult to follow my routine. I am glad that I am not going to travel this month. This tip can be helpful, when I set my goal and notice that my routine can't be followed because of traveling or other foreseeable reason/obstacle. Actually last couple days I will travel. I think I'll try to make good use of the time in the airport or on the plane/bus to meditate Ephesians and think about the application. So far I think I am doing pretty well and spend more than 30 minutes per day for studying Ephesians and making notes like this.
+
+## Day 6, Sep 2nd, 2017 Decide Where
+
+This question is pretty strick forwards. I think I spend most of time working before my computer in my office. When there is a bible and/or soft bible in smart phone, tablets, paper form or App in comptuer should work well.
+Today I am installing BART to my main computer. It took me some times. I'll also try to work a bit on my Greek vocab too.
+One of the discoveries of the day is the frist half of Eph 1, a number of in him appeared, some with 'kai' and after and some without it. I need to figure out what is the different of this 'kai'. Greek connectives can be a difficult issues to handle. I just wonder whether NLP can help us do better in analysis the text. 
+Yesterday, I also spent some time to figure house houw to deal with this wiki in my local repository and connect with github in my new computer.
+
+Reached 130 of 5515. goal is 600.  Eph vocab: 172 to go. 
