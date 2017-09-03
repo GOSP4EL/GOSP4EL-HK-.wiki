@@ -170,3 +170,24 @@ One of the discoveries of the day is the frist half of Eph 1, a number of in him
 Yesterday, I also spent some time to figure house houw to deal with this wiki in my local repository and connect with github in my new computer.
 
 Reached 130 of 5515. goal is 600.  Eph vocab: 172 to go. 
+
+## Day 7, Sep 3rd, 2017 Who is your whole30 
+
+Who can help/support me with my goals? Who can track my progress or walk with me? Who is going to celebrate my success?
+I think God, the reader of this blog/wiki. My facebook friends. My prayer partners from various supporting groups/clubs/ churches?
+BTW, I hope that my goals is not just about who but also whom. How can my study be the blessings to the other. Once I learned better about God's word, I can make better decision in my career and my sharing of good news to others, became a better consultant to my clients.
+
+This morning I listened to sermon with a couple key verses from Ephesian. 3:16 and 20. I think it is worth to memorize and make a study of 3:14-21.
+
+v.19 the relationship between 'love' and 'knowledge' is not that clear. 
+v.16,18,19b, started with hina, which should be three heading of Paul's prayer. v.18 there are four dimesional noun, i.e. length, width, height, depth, where in Chinese only transslated into 3 dimensions.
+v20-21, Paul's praise for God's glory, power. cf. with Lord's prayer Kingdom, power and glory. What is the use of term Kingdom cf. Epistle vs Gospel.
+
+This passage, I observe:
+
+1. Pauls' eagerness of prayer and the posture of prayer.
+2. In general how is this prayer comparing with Lord's prayer and other prayer.
+3. Disciples/Apostles seldom pray for their daily food. Was Jesus really mentioned about daily bread when he taught about prayer. I think that is the daily need(spiritual and emotional), but not necessary exclude the physical need.
+4. The connection between v.13 and the rest in chapter 3.
+
+I simiply find 30 minutes is not enough for study in depth,especially include the study of the vocab.
