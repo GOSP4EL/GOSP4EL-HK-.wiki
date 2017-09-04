@@ -16,7 +16,10 @@ I notice that what I am being and becoming, is more important than what I am doi
  
 ## Take pictures for the impact or the future outcome for my goal achieved?
 
-![](https://earlychurchhistory.org/politics/tacitus-on-christians/)
+
+![Faith of Martyr](https://earlychurchhistory.org/politics/tacitus-on-christians/)
+[Image](https://www.pinterest.com/pin/458874649520987199/)
+
 ![Spiritual Armour and Warrior](https://www.pinterest.com/pin/458874649520987199/)
 
 
