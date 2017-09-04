@@ -25,4 +25,7 @@ I notice that what I am being and becoming, is more important than what I am doi
 
 [Image](https://www.pinterest.com/pin/458874649520987199/)
 
- 
+## Workdone
+
+Write down some thought and notes about Ephesians. Review vocab.
+Eph Vocab 131 to go. NT Greek Vocab: 220
