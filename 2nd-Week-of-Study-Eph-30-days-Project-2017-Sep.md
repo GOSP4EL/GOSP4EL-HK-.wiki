@@ -18,9 +18,11 @@ I notice that what I am being and becoming, is more important than what I am doi
 
 
 ![Faith of Martyr](https://earlychurchhistory.org/politics/tacitus-on-christians/)
-[Image](https://www.pinterest.com/pin/458874649520987199/)
+
+[Image](https://www.pinterest.com/pin/650699846132944109/)
 
 ![Spiritual Armour and Warrior](https://www.pinterest.com/pin/458874649520987199/)
 
+[Image](https://www.pinterest.com/pin/458874649520987199/)
 
  
