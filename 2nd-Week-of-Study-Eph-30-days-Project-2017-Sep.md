@@ -1,5 +1,6 @@
 # 2nd Week
-## Day 8 Vision Time
+## Day 8 September 4, 2017
+Vision Time
 
 ###Write a paragraph about the impact for my goal achieved?
 
@@ -29,3 +30,16 @@ I notice that what I am being and becoming, is more important than what I am doi
 
 Write down some thought and notes about Ephesians. Review vocab.
 Eph Vocab 131 to go. NT Greek Vocab: 220
+
+## Day 9 Halftime
+
+This part is easy. Cut my goal into half. Thus, instead of study 30 minutes Ephesian studies, I cut it to half, i.e. 15 minutes. I already done the NT Greek vocab and the charting of Ephesian for today. Today is a bit tough. Power off from 9-5. Anyway, spend about 25 minutes before the power off, then try do some more charting at least 10 minutes. However, the point is not much about how much time I spend, but how much I learned.
+
+I have a couple question about charting:
+
+1. Should I consider every preposition as a phrase break?
+
+2. how about the connectives at the phrase level, I found a number of 'kai'. I may need to read more about a few key connectives that appear rather often, and compare them. Those are 'kai', 'de' ,'te', 'gar' I may find some more very similar.
+
+3.Genitive structure is another difficult issue? What is the meaning of such genitive? In some cases, we can figure out it by the case of the noun follow. Some time it can still lbe quite ambiguous.
+
