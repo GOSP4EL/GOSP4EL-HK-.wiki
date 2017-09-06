@@ -48,3 +48,6 @@ I have a couple question about charting:
 So far I think have spend more than half hours each day for this project. I think that is the point, keep moving even just half and keep doing can bring us long-term progress. BTW, this is my 2nd 30 day projects. My first project not just help me with the weight loss as the planned goal, but keep going down a bit with healthier living style. I hope to keep not just my physical health but also my spiritual health.
 
 I am reflecting my training and coaching others, without pushing them to start and now it is very difficult to initiate the momentum. I learned a lesson and I hoped that I can keep this in mind and make a difference in the future.
+
+In N.T. Greek vocab learning, there seem to have a number of kata- and sun- at least in Ephesian, it is important to figure out. In gneral, -ago and -acho, -bainoo and -balloo can be easily mixed up.
+There are a number of building term which is not very common in the rest of N.T. 
