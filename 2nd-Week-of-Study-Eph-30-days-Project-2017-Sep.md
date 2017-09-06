@@ -51,3 +51,4 @@ I am reflecting my training and coaching others, without pushing them to start a
 
 In N.T. Greek vocab learning, there seem to have a number of kata- and sun- at least in Ephesian, it is important to figure out. In gneral, -ago and -acho, -bainoo and -balloo can be easily mixed up.
 There are a number of building term which is not very common in the rest of N.T. 
+Vocab of Eph: 90 to go.
