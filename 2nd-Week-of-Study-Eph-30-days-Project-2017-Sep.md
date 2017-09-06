@@ -43,3 +43,8 @@ I have a couple question about charting:
 
 3.Genitive structure is another difficult issue? What is the meaning of such genitive? In some cases, we can figure out it by the case of the noun follow. Some time it can still lbe quite ambiguous.
 
+## Day 10 Half time part 2
+
+So far I think have spend more than half hours each day for this project. I think that is the point, keep moving even just half and keep doing can bring us long-term progress. BTW, this is my 2nd 30 day projects. My first project not just help me with the weight loss as the planned goal, but keep going down a bit with healthier living style. I hope to keep not just my physical health but also my spiritual health.
+
+I am reflecting my training and coaching others, without pushing them to start and now it is very difficult to initiate the momentum. I learned a lesson and I hoped that I can keep this in mind and make a difference in the future.
