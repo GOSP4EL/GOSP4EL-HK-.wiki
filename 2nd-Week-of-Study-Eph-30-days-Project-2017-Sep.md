@@ -52,3 +52,16 @@ I am reflecting my training and coaching others, without pushing them to start a
 In N.T. Greek vocab learning, there seem to have a number of kata- and sun- at least in Ephesian, it is important to figure out. In gneral, -ago and -acho, -bainoo and -balloo can be easily mixed up.
 There are a number of building term which is not very common in the rest of N.T. 
 Vocab of Eph: 90 to go.
+
+## Day 11 Trigger HALT
+
+Yes. Hungry, Angry, Lonely, Tired can stop us to do the right thing. There are other causes keeping us from doing the right or good things to achieve our goals. I tried to do my study in the morning. Thus, I'll have other time to fix it.
+But for typing this journal, I wait until too late. It's very closed to mid-night. I have been working on my English newsletter, which is year behind. This is a biennial newsletter. I think I should try to release twice every year in the future. I can take this as a six months projects rather than 30 days project.
+
+What kind of trigger would stop me for achieving my goal? What kind of trigger would stop my hungry of God's words? I think that is a very good question and always keep in mine.
+
+Wrong priority about work or other things prior to God? Physical health and mental stress.
+
+
+The study today help us to figure out that I was not saved my work of charting with biblearc.com in last few days. The good thing is that I am learning the new tools for Bible study. Logos is also offering something about how to study the Bible recently. For the charting, there are parallel version display. I need to know how to handle the mismatch between the ESV English and SBL Greek version. I found ESV followed quite close to the SBL Greek syntax, at least in phrase level.
+I also did a bit of N.T. Greek vocab exercise. I think I spend more than one hour for today's hustle.
