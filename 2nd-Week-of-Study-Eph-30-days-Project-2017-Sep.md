@@ -65,3 +65,14 @@ Wrong priority about work or other things prior to God? Physical health and ment
 
 The study today help us to figure out that I was not saved my work of charting with biblearc.com in last few days. The good thing is that I am learning the new tools for Bible study. Logos is also offering something about how to study the Bible recently. For the charting, there are parallel version display. I need to know how to handle the mismatch between the ESV English and SBL Greek version. I found ESV followed quite close to the SBL Greek syntax, at least in phrase level.
 I also did a bit of N.T. Greek vocab exercise. I think I spend more than one hour for today's hustle.
+
+## Day 12 September 9, 2017.
+
+I may have a busy day yesterday and forgot to log. Anyway, I did a bit of charting and memorize N.T. greek vocab exercise. Total time should exceed 30 minutes.
+
+Todays question is what if trigger happened, what is my strategy:
+Thus, what if I lost the desire of God's Words. I try to connect with someone who can keep me accountable for my spiritual discipline, my wife?? and who else, claim that in facebook, so that it will long last long, prayer partner and supporting group. Keep posting here, and people may notice that if I missed something here and trp to poke me or prompt me.
+What if I am not able to get up too early or engaging sth else accidentally or unintentionally, then try to push to finish in later morning, then afternoon, then late afternoon .... etc.
+How to stop procrastination?
+
+Thus, the last two days questions? I have admitted I don't have the answer but it is very good to think about it, in whatever plans or projects that we came across. I need to get up very early morning tomorrow for half-marathon race. I'd better stop here. Good night.
