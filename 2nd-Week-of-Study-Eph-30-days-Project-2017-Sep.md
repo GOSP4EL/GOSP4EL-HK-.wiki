@@ -31,7 +31,7 @@ I notice that what I am being and becoming, is more important than what I am doi
 Write down some thought and notes about Ephesians. Review vocab.
 Eph Vocab 131 to go. NT Greek Vocab: 220
 
-## Day 9 Halftime
+## Day 9 , September 5, Halftime
 
 This part is easy. Cut my goal into half. Thus, instead of study 30 minutes Ephesian studies, I cut it to half, i.e. 15 minutes. I already done the NT Greek vocab and the charting of Ephesian for today. Today is a bit tough. Power off from 9-5. Anyway, spend about 25 minutes before the power off, then try do some more charting at least 10 minutes. However, the point is not much about how much time I spend, but how much I learned.
 
@@ -43,7 +43,7 @@ I have a couple question about charting:
 
 3.Genitive structure is another difficult issue? What is the meaning of such genitive? In some cases, we can figure out it by the case of the noun follow. Some time it can still lbe quite ambiguous.
 
-## Day 10 Half time part 2
+## Day 10, September 6, 2017 Half time part 2
 
 So far I think have spend more than half hours each day for this project. I think that is the point, keep moving even just half and keep doing can bring us long-term progress. BTW, this is my 2nd 30 day projects. My first project not just help me with the weight loss as the planned goal, but keep going down a bit with healthier living style. I hope to keep not just my physical health but also my spiritual health.
 
@@ -53,7 +53,7 @@ In N.T. Greek vocab learning, there seem to have a number of kata- and sun- at l
 There are a number of building term which is not very common in the rest of N.T. 
 Vocab of Eph: 90 to go.
 
-## Day 11 Trigger HALT
+## Day 11 September 7, Trigger HALT
 
 Yes. Hungry, Angry, Lonely, Tired can stop us to do the right thing. There are other causes keeping us from doing the right or good things to achieve our goals. I tried to do my study in the morning. Thus, I'll have other time to fix it.
 But for typing this journal, I wait until too late. It's very closed to mid-night. I have been working on my English newsletter, which is year behind. This is a biennial newsletter. I think I should try to release twice every year in the future. I can take this as a six months projects rather than 30 days project.
