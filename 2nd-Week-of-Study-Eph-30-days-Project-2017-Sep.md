@@ -76,3 +76,14 @@ What if I am not able to get up too early or engaging sth else accidentally or u
 How to stop procrastination?
 
 Thus, the last two days questions? I have admitted I don't have the answer but it is very good to think about it, in whatever plans or projects that we came across. I need to get up very early morning tomorrow for half-marathon race. I'd better stop here. Good night.
+
+
+Day 12, September 10,2017. Data of the Goal
+
+I ran for half-marathon this morning and I missed the Sunday service and sermon. I has been pondering, what should I do about Eph. studies during the Sunday/Sabbath. Should I have a break to do something else. Anyway I was watching sermon video of Ehp 1 from John Piper an Ajith Fernando. Rev. Piper only talked about the 4-6, focus on the mystery of God's plan in Ephesian. Ajith mentioned two prayer by Paul -- Doxology and prayer for Ephesians. He consider these as the core of the Gospel Theology and fear that the church with focus on other missions rather than proclaiming the wonderful Gospel. Paul was thankful for the faith and love of Ephesian and pray for the knowledge to understand hope of glorious inheritance and greatness of God's power. Ephesian is a book of church, a community in Christ. One of my concern, as we are thinking about merely the hope in the future, people do not see the relevance of the daily life. Ajith also mentioned people came to the church for their personal need, but only the glory and greatness of God through God's people keep them staying the church, as they see the hope is more than their personal need.
+
+Data is important, how do I work on the data? I put 30 minutes per day studies of Ephesians and the vocab as my goal. I was thinking to cut it into half, that is 15 minutes. I think there is not much I can do besides warm up for the study. Thus, I think I will keep study in 30 minutes, usually it's longer than that. At the same time, I think I will cut the goals as half, like do it in thirty days. Then, do it in 15 days. I think I am going to reach that goal pretty soon.
+What I am using is a spreadsheet, to record how many time that I spend for this project. So far I didn't keep the time very strict, but just put 30+ for each day. I may do it a bit better. I just wonder how important is the preciseness of the data in different projects or situation. Measuring weight can be quite obvious, vocab test score and how many new words add can be another way of building up my data. That's all for today, and see whether I have more time to work on the vocab.
+
+
+
