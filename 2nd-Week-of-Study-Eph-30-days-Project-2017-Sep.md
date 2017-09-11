@@ -86,9 +86,16 @@ Data is important, how do I work on the data? I put 30 minutes per day studies o
 What I am using is a spreadsheet, to record how many time that I spend for this project. So far I didn't keep the time very strict, but just put 30+ for each day. I may do it a bit better. I just wonder how important is the preciseness of the data in different projects or situation. Measuring weight can be quite obvious, vocab test score and how many new words add can be another way of building up my data. That's all for today, and see whether I have more time to work on the vocab.
 
 ## Day 14, September 11, 2017. Ephesian 3:1-21
+
 I have done some charting this time and I have the following observation:
 
 1. 3:10 the phrase order in ESV is quite different from SBL Greek. I just wonder what is the reason of such change.
 2. The phrase "For this reason" from 1-3 in English from two different Greek phrases: 1:15, "dia totou", 3:1 & 14, "totou karin" I think those can be important discourse markers. I need to look up those phrases in other places in Ephesians and other epistles. What hints can we find the different uses of 'connective phrases' as discourse marker? How will this affecting our understanding of the author's writing style?
 3. Fronting dative, 'in him', 'in Christ' I found a number of places fronting dative, then follow with very long relative clauses. That is another syntax that we may need to pay attention.
+
+### Day 14 question: Who is ahead of you?
+
+Biblearc: there are courses, especially John Piper seems to be an advocate of charting and biblearc, as biblearc was gifen to Bethel Seminary. I guessed John Piper can be a good role model as a serious bible student. I recalled Mr. Fremont, who was my teacher of a number of courses in Theological College. He passed away last year a few months after I visiting him with my son. I also recalled my other teachers in Bible school and almost all of them are retired. I am also thinking my mentor when I was a teen. He is also retired after decades pastoring church faithfully. My question is that since I have so many witness of importance of serious Bible study, why didn't I take it serious earlier. I am really ashamed about that. How about you? Should you be a serious Bible students earlier.
+Certainly there are a number of New Testament Greek vocab learners ahead of me. I just wonder how can I engage them to the FLEX Greek projects. OK. I signed up with the logos ten days Bble studying course.
+Well, I can also ask in FB.
 
