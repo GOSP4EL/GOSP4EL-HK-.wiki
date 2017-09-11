@@ -99,3 +99,4 @@ Biblearc: there are courses, especially John Piper seems to be an advocate of ch
 Certainly there are a number of New Testament Greek vocab learners ahead of me. I just wonder how can I engage them to the FLEX Greek projects. OK. I signed up with the logos ten days Bble studying course.
 Well, I can also ask in FB.
 
+NT Grk: 385/5515.
