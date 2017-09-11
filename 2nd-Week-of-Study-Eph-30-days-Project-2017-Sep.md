@@ -2,7 +2,7 @@
 ## Day 8 September 4, 2017
 Vision Time
 
-###Write a paragraph about the impact for my goal achieved?
+### Write a paragraph about the impact for my goal achieved?
 
 It can develop my discipline of take studying something, God's Word, which will last forever. This will help me to understand better about the will of the most important in the Universe and the source of good thing, love, hope, joy, greatness, right, just. It helps me to connect with the one, who is the authority, power, loving ruler of the Kingdom, all glory. I can reaffirm my identify with God that:
 I am not longer enemy of Him, but but member in His family.
