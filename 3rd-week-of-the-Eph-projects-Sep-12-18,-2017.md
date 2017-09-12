@@ -5,3 +5,8 @@ Technically now is Sep 13(i.e. 12:14 a.m.) I am able to spend 30+ minutes on cha
 Answering the question： Go to Library, I think that include on line course. I already subscribe the logos 10 days of Bible study. OK. I am a few days behind. I'll try to catch up in my next couple weeks, especially during the weekend. Another potential course is the phrasing clause for biblearc.com.
 
 I also done a bit of N.T. Greek memrise.com, plus 30+ Eph studies. That's all for today. 
+
+I found one more free open source online Biblical language resources.
+
+http://bibleol.3bmoodle.dk/
+
