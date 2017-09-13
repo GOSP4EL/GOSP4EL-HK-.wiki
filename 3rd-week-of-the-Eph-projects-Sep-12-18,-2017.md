@@ -10,3 +10,10 @@ I found one more free open source online Biblical language resources.
 
 http://bibleol.3bmoodle.dk/
 
+## Day 16, Sep 13, 2017. Read through Grk ch4-6
+
+Try to associate and locate those difficult words from the text. On observation is that the Word of God as spiritual sword is not using 'logos' and 'rhema'. Try to look up work with phonological interesting combination of 'fq' i.e. phi and theta. I found those term with such combination is not that popular, I just wonder whether there can be a kind of borrowing or with other etymological reason? This is just a very rough hypothesis.
+
+### Day 15: Mark your progress
+
+I did mark my progress in this chart for the vocabulary and also keep marking yes or no about done with 30 minutes. Since every time I spend more than 30 minutes until now. I just wonder how quantitative measurement is important in our case. Anyway, I'll go ahead and do more vocab learning, which may not record in todays record, but tomorrow. I think that's still fine. I think that project is not supposed to be legalistic. BTW, I think half of the goal has been done. I found it challenge in a couple days when I was rather tired, like after finishing a half-marathon race or a full day of work. Actually today I spend significant time learning sign language, which is rather expected energy draining. 
