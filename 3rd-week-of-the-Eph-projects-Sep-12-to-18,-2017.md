@@ -36,3 +36,7 @@ One of the interesting discovery is the chiasm in Eph 15, 16 in today's charting
 My Eph lexicon still remained 34 to learn, I just wonder should I limited to the vocabulary only appear 5 times or more first. Then try to tackelthe rest. May be I can focus to each book, for 10 times first, then keep moving downward until 5 times. I also found helpful to study a bit the morpheme first. I may try to look up the morpheme and study the morpheme first.
 
 NT Greek:435/5515, 
+
+### 30DoH question of Day 17, Every adventure need a sound track. 
+
+I have been listening the audio scripture, hopefully I can produce more scripture in audio format to others. That's why I started the project of ABCD -- audio bible of Chinese dialects.  I can also listening songs from the scriptural related in Ephesians.
