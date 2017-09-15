@@ -32,7 +32,8 @@ Well, I think I am still doing relative well. I slept well last night. It has be
 ## Day 18, Sep 15, 2017. Charting Eph 4
 
 One of the interesting discovery is the chiasm in Eph 15, 16 in today's charting. 
-![Something Wrong!](https://github.com/GOSP4EL/GOSP4EL-HK-/blob/master/Eph.JPG)
+
+![## Something Wrong!](https://github.com/GOSP4EL/GOSP4EL-HK-/blob/master/Eph.JPG)
 
 I may need to pay attention to this kind of structures in Ephesian in the parallel structure and a larger structure in the book.
 
