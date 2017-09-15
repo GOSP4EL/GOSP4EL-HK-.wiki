@@ -31,7 +31,10 @@ Well, I think I am still doing relative well. I slept well last night. It has be
 
 ## Day 18, Sep 15, 2017. Charting Eph 4
 
-One of the interesting discovery is the chiasm in Eph 15, 16 in today's charting. I may need to pay attention to this kind of structures in Ephesian in the parallel structure and a larger structure in the book.
+One of the interesting discovery is the chiasm in Eph 15, 16 in today's charting. 
+![Something Wrong!](https://github.com/GOSP4EL/GOSP4EL-HK-/blob/master/Eph.JPG)
+
+I may need to pay attention to this kind of structures in Ephesian in the parallel structure and a larger structure in the book.
 
 My Eph lexicon still remained 34 to learn, I just wonder should I limited to the vocabulary only appear 5 times or more first. Then try to tackelthe rest. May be I can focus to each book, for 10 times first, then keep moving downward until 5 times. I also found helpful to study a bit the morpheme first. I may try to look up the morpheme and study the morpheme first.
 
