@@ -28,3 +28,11 @@ N.T. Greek vocab: reached 400/5515 Eph: 37/500+ to go
 Day 16 topic: going through the Dip, when it feel like times to quit?
 
 Well, I think I am still doing relative well. I slept well last night. It has been difficult before that as I was not sleeping well and with something pressing with deadline etc. I still have something that I am behind, but I notice that I am not perfect. I will still keep pressing on, quite likely with another 30 days goal, then another ... hopefully, I will see that my missions and my dreams will beyond my expectation as I trust the Lord and all glory should be His. I'll keep pray that God will grant us wisdom to achieve what He entrusted us. The author of the 30DoH suggested to ask the help from those people as the answer of the who questions in a number of days before. One of the most important resource person helping us to overcome the hurdle is Jesus, may His name be praised all days. I am glad that I also did a bit of reading of Eph 6 about the spiritual armor slowly today. I recalled my teachers in Bible translation classes in 1993, they told us who real is the spiritual battle and at time one SIL member was killed by his local mother tongue translator/colleague in South Pacific. The spiritual battle has been real and going all ... Besides who, the availability of the Words of WHO transforming life in different difficult situations ... 
+
+## Day 18, Sep 15, 2017. Charting Eph 4
+
+One of the interesting discovery is the chiasm in Eph 15, 16 in today's charting. I may need to pay attention to this kind of structures in Ephesian in the parallel structure and a larger structure in the book.
+
+My Eph lexicon still remained 34 to learn, I just wonder should I limited to the vocabulary only appear 5 times or more first. Then try to tackelthe rest. May be I can focus to each book, for 10 times first, then keep moving downward until 5 times. I also found helpful to study a bit the morpheme first. I may try to look up the morpheme and study the morpheme first.
+
+NT Greek:435/5515, 
