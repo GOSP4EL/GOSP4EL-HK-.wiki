@@ -53,4 +53,6 @@ Today, I had spend hours learning arcing and working on Ephesians Chapter one. I
 
 Pauline epistle's Faith, Love and Hope are in this chapter. I think these verses are very encouraging for us to know about God's greatness, love to us and his glory and our future hope.
 
+### Day 18 Balloon fly without anchor
 
+Are there some people being obstacle achieving my goals. I didn't find people discourage myself to study God's word in depth. I think myself is the major anchor. Well, people from the secular world may laugh at me, but I don't have much to do with them. Hmm, this can be a bad thing. When we were studying in the cubicle and enjoying God's words but not really apply what we learned to serve and interact with God's words beyond the Christian community, that's too bad.  How can I communicate what I learned from the summary to other people, who are not yet believers? Do we see them as anchor, or do we love our anchors and want them to fly with us.
