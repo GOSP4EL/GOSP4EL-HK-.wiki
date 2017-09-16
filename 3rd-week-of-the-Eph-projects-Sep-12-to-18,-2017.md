@@ -44,3 +44,13 @@ NT Greek:435/5515,
 ### 30DoH question of Day 17, Every adventure need a sound track. 
 
 I have been listening the audio scripture, hopefully I can produce more scripture in audio format to others. That's why I started the project of ABCD -- audio bible of Chinese dialects.  I can also listening songs from the scriptural related in Ephesians.
+
+## Day 10, Sep 16, 2017 Ephesian 1, Arcing
+
+Today, I had spend hours learning arcing and working on Ephesians Chapter one. I think it is very rewarding. I come up with the summary of chapter 1 as:
+
+"Apostle Paul wrote to believers in Ephesian. Greet with blessings(spiritual blessings, chosen, heirs) with focus of God's predestined will. In Christ, we 1. were  redeemed/forgiven, 2. obtained heritage and 3. heard truth/gospel and sealed by H.S.  Thank for Ephesian Christian's faith and love, prayed for spirit of wisdom/revelation of knowledge to know what: 1. hope with calling, 2. riches of inheritance 3. immeasurable greatness of Power-- Christ raised from death and above all."
+
+Pauline epistle's Faith, Love and Hope are in this chapter. I think these verses are very encouraging for us to know about God's greatness, love to us and his glory and our future hope.
+
+
