@@ -59,7 +59,27 @@ Are there some people being obstacle achieving my goals. I didn't find people di
 
 I also listened to a couple scripture songs from Ephesians and a couple other passages in youtube. 
 
-##Day 20, Sep 17, 2017 Ephesian Arcing chapter 2-3
+## Day 20, Sep 17, 2017 Ephesian Arcing chapter 2-3
 
 Summary：
 “We were dead in sin, God was rich in Mercy making us alive with Christ. By Grace through faith were saved. For we are his workmanship and Christ is our peace. For this reason, Paul was prisoner for the gentile about the mystery so that we would not lost heart and Paul bowed his knee that we would be strengthened through faith and rooted in love to know Christ love and be filled with God's fullness. 2 verses of Doxology at the end of the prayer in Chapter 3.
+
+### Day 19 Tool Time
+
+I have been using a number of tools. Picking up the right tools can be quite time consuming. The tools that I am using:
+
+1. Bible Works 9
+
+2. BART
+
+3. Logos
+
+4. Bible Arc
+
+5. Memrize
+
+6. Github
+
+7. FLEX - for Greek lexicon
+
+You may want to pick something to suit you most.
