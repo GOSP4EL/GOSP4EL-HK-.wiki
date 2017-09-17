@@ -45,7 +45,7 @@ NT Greek:435/5515,
 
 I have been listening the audio scripture, hopefully I can produce more scripture in audio format to others. That's why I started the project of ABCD -- audio bible of Chinese dialects.  I can also listening songs from the scriptural related in Ephesians.
 
-## Day 10, Sep 16, 2017 Ephesian 1, Arcing
+## Day 19, Sep 16, 2017 Ephesian 1, Arcing
 
 Today, I had spend hours learning arcing and working on Ephesians Chapter one. I think it is very rewarding. I come up with the summary of chapter 1 as:
 
@@ -58,3 +58,8 @@ Pauline epistle's Faith, Love and Hope are in this chapter. I think these verses
 Are there some people being obstacle achieving my goals. I didn't find people discourage myself to study God's word in depth. I think myself is the major anchor. Well, people from the secular world may laugh at me, but I don't have much to do with them. Hmm, this can be a bad thing. When we were studying in the cubicle and enjoying God's words but not really apply what we learned to serve and interact with God's words beyond the Christian community, that's too bad.  How can I communicate what I learned from the summary to other people, who are not yet believers? Do we see them as anchor, or do we love our anchors and want them to fly with us.
 
 I also listened to a couple scripture songs from Ephesians and a couple other passages in youtube. 
+
+##Day 20, Sep 17, 2017 Ephesian Arcing chapter 2-3
+
+Summary：
+“We were dead in sin, God was rich in Mercy making us alive with Christ. By Grace through faith were saved. For we are his workmanship and Christ is our peace. For this reason, Paul was prisoner for the gentile about the mystery so that we would not lost heart and Paul bowed his knee that we would be strengthened through faith and rooted in love to know Christ love and be filled with God's fullness. 2 verses of Doxology at the end of the prayer in Chapter 3.
