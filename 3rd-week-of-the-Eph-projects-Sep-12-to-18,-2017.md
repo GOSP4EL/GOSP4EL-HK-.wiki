@@ -62,7 +62,7 @@ I also listened to a couple scripture songs from Ephesians and a couple other pa
 ## Day 20, Sep 17, 2017 Ephesian Arcing chapter 2-3
 
 Summary：
-“We were dead in sin, God was rich in Mercy making us alive with Christ. By Grace through faith were saved. For we are his workmanship and Christ is our peace. For this reason, Paul was prisoner for the gentile about the mystery so that we would not lost heart and Paul bowed his knee that we would be strengthened through faith and rooted in love to know Christ love and be filled with God's fullness. 2 verses of Doxology at the end of the prayer in Chapter 3.
+“We were dead in sin, God was rich in Mercy making us alive with Christ. By Grace through faith we were saved. For we are his workmanship and Christ is our peace. For this reason, Paul was prisoner for the gentile about the mystery so that we would not lost heart and Paul bowed his knee that we would be strengthened through faith and rooted in love to know Christ love and be filled with God's fullness. 2 verses of Doxology at the end of the prayer in Chapter 3.
 
 ### Day 19 Tool Time
 
