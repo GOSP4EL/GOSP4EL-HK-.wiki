@@ -1,4 +1,4 @@
-Day 21, Sep 19, 2017. Eph 4, Phrasing the Ephesian. 30DOH Advise: Batch, Batch, Batch
+## Day 21, Sep 19, 2017. Eph 4, Phrasing the Ephesian. 30DOH Advise Day 20: Batch, Batch, Batch
 
 I missed a day yesterday. I did the vocabulary in N.T. Greek but not the Ephesian study. I think i need to make it up this day with today's idea of Batch, Batch Batch!
 
