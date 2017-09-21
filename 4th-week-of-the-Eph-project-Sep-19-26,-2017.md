@@ -21,4 +21,7 @@ The N.T. Greek up to 555, i.e. 10% of N.T. Greek.
 
 I did take a break by running. My way of take a break is change to different job of different nature or sometime exercise. Yes, I did take a break. Occasionally I will slow down intentionally or unintentionally. A lot of times, in a stream line, I need to take a break, when something unexpected happen. Almost always I can find something else to do, without being idle. I also consider reading the Bible is kind of break as well. Now my problem is kind of addition spending too much for the assignment of studying Bible. I pray that God will keep and even increase my desire for Him and His Words.
 
+## Day 23, Sep 21, 2017 Eph 6, phrasing.
+
+Spiritual armors started, the first three items are starting with participle, but the last two items, helmet and swords, started with nouns. Any significance in this difference? The first part are talking about Son/Father and master/slave relationship. The introduction and prayer in the spiritual affairs cover half the the texts about the spiritual warfare, however the metaphor draw us a lot of the attention. Thus, I think the awareness of the spiritual warfare and prayer can be rather crucial. Again, I spend more than 30 minutes just for studying and phrasing the text.
 
