@@ -25,3 +25,28 @@ I did take a break by running. My way of take a break is change to different job
 
 Spiritual armors started, the first three items are starting with participle, but the last two items, helmet and swords, started with nouns. Any significance in this difference? The first part are talking about Son/Father and master/slave relationship. The introduction and prayer in the spiritual affairs cover half the the texts about the spiritual warfare, however the metaphor draw us a lot of the attention. Thus, I think the awareness of the spiritual warfare and prayer can be rather crucial. Again, I spend more than 30 minutes just for studying and phrasing the text.
 
+### 30 DoH Advise Day 22: Perfect is not the goal, every day is the chance to do it over
+
+I fear that every day is the chance to do it over, it's a bit too relax. While perfect is not the goal, we would like to see the improvement and celebrate. 
+
+## Day 24, Sep 22, 2017. Eph 1-6, Over view, mark a few key verses, Look up "Myster". 
+As read through the passage again, I'll see the whole book is about
+The predestination will of God chosen us and give us special blessings through his grace and make us different and connect with God again and remove the walls and in contrast with our own life, that our new life style can be very different. Then, Paul instruct us that what should be different in our behavior walking in the light, and relate with others in our relationship son/father, husband/wife and master/slave. A special metaphor of Christ-church relationship associate with husband/wife relationship, which is one of the mystery. There are four scope of mystery according New Bible Dictionary:
+1. mystery of God's wisdom/plan of predestination
+2. historical mystery of Christ, especially not as the Jew expected and the savopr to both Jew and Gentile
+3. Spiritual perception of Christ relationship of the church and husband/wife.
+4. Eschatological -- revelation about the mystery in the future, which hasn't been revealed yet.
+
+Besides 4, all other three are in the book of Ephesians.
+The application is knowing that we don't know much about the mystery and keep asking for wisdom, especially the true knowledge(as in the book of Colosians) about what God want us to know, which is his love and the nature of His goodness.
+
+### 30DOH Advise Day 23:Hustle is a life style
+
+I don't know much about axe body spray, I never used body spray. I think I am a Chinese with the traditional character of hardworking with gilt in general. Some people don't like the ideas of balance. However, I think Jon is right to be careful for being very unbalanced in the seven dimension.
+
+Physical, Emotional, Spiritual, Social, Financial, Career and Mental/intellectual
+
+I'm glad that I am doing fine in general.
+
+N.T. Greek:644/5515
+
