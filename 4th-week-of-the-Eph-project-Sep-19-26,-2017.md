@@ -29,7 +29,7 @@ Spiritual armors started, the first three items are starting with participle, bu
 
 I fear that every day is the chance to do it over, it's a bit too relax. While perfect is not the goal, we would like to see the improvement and celebrate. 
 
-## Day 24, Sep 22, 2017. Eph 1-6, Over view, mark a few key verses, Look up "Myster". 
+## Day 24, Sep 22, 2017. Eph 1-6, Over view, mark a few key verses, Look up "Mystery". 
 As read through the passage again, I'll see the whole book is about
 The predestination will of God chosen us and give us special blessings through his grace and make us different and connect with God again and remove the walls and in contrast with our own life, that our new life style can be very different. Then, Paul instruct us that what should be different in our behavior walking in the light, and relate with others in our relationship son/father, husband/wife and master/slave. A special metaphor of Christ-church relationship associate with husband/wife relationship, which is one of the mystery. There are four scope of mystery according New Bible Dictionary:
 1. mystery of God's wisdom/plan of predestination
