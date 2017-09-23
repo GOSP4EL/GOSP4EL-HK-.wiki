@@ -50,3 +50,30 @@ I'm glad that I am doing fine in general.
 
 N.T. Greek:644/5515
 
+## Day 24, Sep 23, 2017, Ephesian 1-6 Greek read through, mark vocab in 1-3
+Reading through the Greek text once, take me already half hours. I also learned how to use the lookup and markup features in Biblearc. 
+
+### Day 24, Excuses hate the bright light
+
+Ask myself what are my excuses?
+
+1. I have been doing more than half hours, and achieve almost every days, just missed one day? Do I need to be perfect?
+
+I don't need to be perfect, then keep going.
+
+2. I am too busy.
+
+No. God's words is so important both for my spiritual growth and my professional development as well. I always but this goal/hustle right after my devotion and before my other work. It seems working very well.
+
+3. I travel a lot and messed up my schedule.
+
+Then, make it up in your  free time. Then, meditate the book or listening to it, or do something with it while you're on the plane or traveling. Or memorize, you are creative in love to find the engagement for the Biblical resources. 
+
+BTW, whatever excuse, we have a great God to pray to. No Excuse.
+
+
+
+
+
+
+
