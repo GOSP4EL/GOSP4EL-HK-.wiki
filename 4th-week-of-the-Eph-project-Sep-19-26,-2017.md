@@ -81,7 +81,9 @@ Gamification -- put a time limit. I already did my goal over time. Shall I put a
 
 Memrise allow kind of gamification in learning vocab, with score, leaderboard, different level, badge, etc. I don't know whether that became the reason I became addict of learning vocab. etc. When I am traveling, I can still working on memrize. Thus, that is a good game.
 
-Scriptural engagement, when gamification is not new. A lot of time, we are thinking about gamification/scriptural enagagement for others, but how about for myself. I think I can ask someone who are good at this. 
+Scriptural engagement, when gamification is not new. A lot of time, we are thinking about gamification/scriptural engagement for others, but how about for myself. I think I can ask someone who are good at this.
+
+NT Greek vocab: 725/5515, I think I'd better, put this on a progress chart.
 
 
 
