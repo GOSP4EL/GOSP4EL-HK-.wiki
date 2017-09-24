@@ -16,4 +16,14 @@ Predestination ideas/concept and element and the practical teaching  -- as our b
 I have been thinking about gamification and war, as I am thinking about the spiritual armour and the spiritual we are facing. What can we learn by game? 
 Yesterday, someone play a game to associate every thing to the Gospel. I think that is a cool game. How can we modify the game?
 
+### 30DOH advise #26 Look into the future
+
+The questions is where do I want to be in 60 days journey and 1 year journey of this hustle?
+
+Actually this is not my second 30DOH, the first one is about losing weight. I got it done, and I don't think I need to keep losing weight every month. I think I am find in pretty good shape. I develop a long list of things that I need to hustles in the future. I think I will see more in depth study being completed, I would like to see a combination of three projects next month: the study of Hebrew, keep my weight for next half-marathon, to develop better prayer life.
+
+In one year, I would like to see that I read 2000 pages and finished one course in machine learning/NLP or equivalent.
+
+
+
 
