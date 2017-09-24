@@ -24,6 +24,8 @@ Actually this is not my second 30DOH, the first one is about losing weight. I go
 
 In one year, I would like to see that I read 2000 pages and finished one course in machine learning/NLP or equivalent.
 
+I send the following request to a Machine Learning channel of Kingdom builder slack group:
 
+"I am looking for peer mentor to be mutually accountable or forming a study group to commit to learn about ML/NLP my goals is to read 2000 pages and done with a ML online course  in next 12 months. I'll keep a journal and sharing my experience in my blog or in a google document, etc. Even better, if someone here can be my mentor and point me to the right way. Thanks."
 
 
