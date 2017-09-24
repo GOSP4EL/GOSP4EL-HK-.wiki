@@ -50,7 +50,7 @@ I'm glad that I am doing fine in general.
 
 N.T. Greek:644/5515
 
-## Day 24, Sep 23, 2017, Ephesian 1-6 Greek read through, mark vocab in 1-3
+## Day 25, Sep 23, 2017, Ephesian 1-6 Greek read through, mark vocab in 1-3
 Reading through the Greek text once, take me already half hours. I also learned how to use the lookup and markup features in Biblearc. 
 
 ### Day 24, Excuses hate the bright light
@@ -71,6 +71,17 @@ Then, make it up in your  free time. Then, meditate the book or listening to it,
 
 BTW, whatever excuse, we have a great God to pray to. No Excuse.
 
+## Day 26, September 24, 2017. Studying the vocab of Ephesians
+
+Today is Sunday. I got a chance to review the Ephesians vocab with frequency of 5 or above. I remember that we were remembering the vocab of frequency in N.T. 10 times or above, when I was in Bible college. I am glad to see some progress over these year.
+
+### 30DoH Day 25 advise: Game On
+
+Gamification -- put a time limit. I already did my goal over time. Shall I put a lower limit, to prevent me to addict to the hustles. Maybe I should, as I were staying relatively late in the last few weeks. I started travelling tomorrow. The challenge is how to remember for the hustle in the next few days. I have 4 more days to go.
+
+Memrise allow kind of gamification in learning vocab, with score, leaderboard, different level, badge, etc. I don't know whether that became the reason I became addict of learning vocab. etc. When I am traveling, I can still working on memrize. Thus, that is a good game.
+
+Scriptural engagement, when gamification is not new. A lot of time, we are thinking about gamification/scriptural enagagement for others, but how about for myself. I think I can ask someone who are good at this. 
 
 
 
