@@ -28,4 +28,26 @@ I send the following request to a Machine Learning channel of Kingdom builder sl
 
 "I am looking for peer mentor to be mutually accountable or forming a study group to commit to learn about ML/NLP my goals is to read 2000 pages and done with a ML online course  in next 12 months. I'll keep a journal and sharing my experience in my blog or in a google document, etc. Even better, if someone here can be my mentor and point me to the right way. Thanks."
 
+## Day 28 and 29, Sep 26-27
 
+Yesterday, I did of arcing on the second part of chapter one.
+I should be done with 30 days hustle on Sep 26. That was yesterday. Yesterday I was very busy traveling visiting.
+Today, I tried to work a bit earlier and end up there are still a lot of chores or pushing me spend more than half hours I want to take the bus, which I can have more time to sit down and read more. End up I was reading in a subway. But anyway I am quite certain that I spend more than half time to read through Ephesian in ESV a number of times.
+
+I was pondering a few things --
+
+1. Grace through faith(2：8） -- it is a great blessing to understand, we don't own what we have. I thought many missionaries, minister and parents misunderstood what they have and what they own, what they have is temporary for stewardship. We are not able to handle issues in life, because we don't own our life, but only the ultimate owner and creator can fix it.
+
+2. What does it mean ‘walk in love'(5:2)? If we are beloved, then we can walk in love naturally? Being vs. doing?
+
+3. what as unwise but as wise(5:15)? Besides walk in love, we need to walk wisely. Be wise and in love are two things. It's not either or. May the lord grand me both love and wisdom.
+
+4. 5:3 "But among you there must not be even a hint of sexual immorality, or of any kind of impurity, or of greed, because these are improper for God’s holy people." Does it mean that, that's not OK, if not among you. Obviously not. However, why the author put the among you here.
+
+### 30DOH Be Grateful
+
+I am very thankful for many friends, teachers in Bible colleges and Seminaries. Many of pastors,theologians and believers preached, wrote and served faithful to demonstrate the faithfulness of God and His Words. Friends and groups have been supporting us in the Bible translation and transformation ministry. All these keep motivating me to study God's words and strengthen my believe of  the relevance and power of God's word.
+
+
+
+ 
