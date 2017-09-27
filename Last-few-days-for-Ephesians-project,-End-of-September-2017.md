@@ -44,7 +44,7 @@ I was pondering a few things --
 
 4. 5:3 "But among you there must not be even a hint of sexual immorality, or of any kind of impurity, or of greed, because these are improper for God’s holy people." Does it mean that, that's not OK, if not among you. Obviously not. However, why the author put the among you here.
 
-### 30DOH Be Grateful
+### 30DOH #27 Be Grateful
 
 I am very thankful for many friends, teachers in Bible colleges and Seminaries. Many of pastors,theologians and believers preached, wrote and served faithful to demonstrate the faithfulness of God and His Words. Friends and groups have been supporting us in the Bible translation and transformation ministry. All these keep motivating me to study God's words and strengthen my believe of  the relevance and power of God's word.
 
