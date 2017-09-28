@@ -48,6 +48,13 @@ I was pondering a few things --
 
 I am very thankful for many friends, teachers in Bible colleges and Seminaries. Many of pastors,theologians and believers preached, wrote and served faithful to demonstrate the faithfulness of God and His Words. Friends and groups have been supporting us in the Bible translation and transformation ministry. All these keep motivating me to study God's words and strengthen my believe of  the relevance and power of God's word.
 
+## Day 30, Sep 28, 2017 Memorize the Grk text 2:8
+Today I spend half hour to memorize:
 
+τη γαρ χαριστι εστε σεσωμενοι και τοτου ουκ εξ υμων, θεου το δωρον.
+
+### 30DOH advise #28 overcome the fear use one hour timer
+
+Why do I fear something I am passionate? I found this question is more interesting. Fight procrastination, that is one of the key. I think that is why the Great Commandment, "Go!" which mean 'do something'
 
  
