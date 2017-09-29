@@ -58,3 +58,18 @@ Today I spend half hour to memorize:
 Why do I fear something I am passionate? I found this question is more interesting. Fight procrastination, that is one of the key. I think that is why the Great Commandment, "Go!" which mean 'do something'
 
  
+## Day 31, Sep 29, 2017 Greek Vocab 20+ minutes, read through some key verses 10+ minutes
+
+As I tried to memorize the vocab, I found there are some minimal pairs worthy me to spend more time to study, especially like a number of connectives: because, so that, therefore, .... no longer, neither,  those are very similar, and there are many synonym. Just knowing the gloss is not enough, besides Loud and Nida's lexicon what kind of resources can help me to figure out the meaning of those words.
+
+I don't know which day I missed for the 30Doh, I think I'll come to and end and I'll try to travel for a few days and think about what should be my next 30Doh projects. I think we don't just need to have the 30Doh project and be legalistic, we may need to be more legalistic in enjoying break, relax and the presence of God and his creation. We need to enjoy the relationship that  He has granted us. I think it is also important to think about what are the core values behind 30DOH, whether those value are Biblical or not. I think that can be my next 30DOH project - read through the book about finishing and reveal the core value and modify or customize the 30DOH and develop the procedure and style of finishing well.
+
+### 30DOH advice 29 Make Hustle a Habit, mark what is work and isn't work
+
+I found that I just wrote it up and response as the 29th advice. Yes, that can be my next project. I already look up similar book by Tony Robin, David Brockman, watch videos of Simon Sinek, Global leadership submit
+
+### The last advice 30th: It's time to brag, in my word to celebrate
+
+This is my second 30DOH project. The first one is about lost 4 kg, I did it or very closed. I didn't gain the weight back but up and down within 1 kg since then. My second project is also very beneficial for me to learn more about God's words, and helping my spiritual appetites, and I even spend one day fasting along with the studying as spiritual discipline. I make my notes of the study available to others in  my kind of blog/wiki here. I have done a number of things in the last two projects include finished my fifth half-marathon with my best time. I think it would not happen, if I carried with 4 kg more. 
+  
+
