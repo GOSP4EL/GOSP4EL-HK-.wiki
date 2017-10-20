@@ -16,7 +16,7 @@ Then, we had a series of GOSP4EL(HK) meeting
 
 6. July 22,2017,gosp4el_hk#6基督徒的使命實踐与資源共享,  https://goo.gl/epTg3Q
 
-7. October 20-22, 2017 Hackathon?? Looking for venue
+7. October 20-22, 2017 Hackathon.
 
 I hope that we can put our discussion and collaboration for action and impact for God's glory.
 
