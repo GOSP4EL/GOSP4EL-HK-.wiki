@@ -7,6 +7,13 @@ As Bible translation practitioners for years, I started realize translation is o
 
 ## What is hackathon? 
 
+## What are the features, type and categories of hackathon?
+
+## What are the tips or criteria of a successful hackathon?
+
+## How can we measure the success of a hackathon?
+
+
 ## Who and whom?
 
 ## What cost and what gain?
