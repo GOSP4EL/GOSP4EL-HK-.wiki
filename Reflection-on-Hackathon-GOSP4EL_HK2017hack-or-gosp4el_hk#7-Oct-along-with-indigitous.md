@@ -1,5 +1,9 @@
 # I have the following questions about hackathons.
 
+## What did I know what are the subject matter and content behind these technologies?
+
+I think that is the most stunning thing that I found out in this hackathon. Many of the programmers are extremely intelligent programmer. However, some of them are using AI for language learning, psychotherapist and my colleagues and I are working on computer aided translation for bible translation.
+As Bible translation practitioners for years, I started realize translation is only a technology and we have to be focus on the process and the products, but what matter most is the subject and content behind these products and processes. Knowing God's message, knowing God's calling and knowing God himself. I think that's one of the key objectives or goals that I need to spend more time for my next journey.
 
 ## What is hackathon? 
 
