@@ -25,3 +25,4 @@ What I need to prepare or do, before, during and after the #hack?
 
 What are the best practice and policy?
 
+What is my personal perspective? What are others'?
