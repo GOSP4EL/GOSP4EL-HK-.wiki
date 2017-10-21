@@ -17,6 +17,9 @@ What is hakathon in Christian context?
 
 What are the unexpected outcome? what are the values of these outcome?
 
+There are productivity of expected and unexpected. 
+Hackathon put myself or others in a something beyond our norm or status quo. I think that was God had been doing in my life as well. Sometimes I was the most 'productive' when I was sick, I was not able to do what I used to do or I am in some kind of adversary. There are a common features of the above, I am not able to rely on myself. My brain in kind of tiring and jetlag mode can create an environment that I did not use to have -- every thing, I though, is under the control.  
+
 How does it improve?
 
 What did the Bible say about technology, technologist and the kingdom?
